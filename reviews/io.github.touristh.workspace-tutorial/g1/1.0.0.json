@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.touristh.workspace-tutorial",
+  "generation": 1,
+  "version": "1.0.0",
+  "sha256": "1a644eb9c9598855710ccf8a0a53513b5079992a24e9b5422f3891f91a8173d9",
+  "events": [
+    {
+      "commentId": 7629646600,
+      "issueNumber": 21,
+      "reviewer": "TouristH",
+      "reviewerId": 143396778,
+      "status": "verified",
+      "createdAt": "2026-12-11T17:55:21Z",
+      "note": "\u4E91\u4E91\u9759\u6001\u5BA1\u6838\u901A\u8FC7\uFF1A\u6838\u5BF9 v1.0.0 \u6E90\u7801\u3001\u6253\u5305\u811A\u672C\u3001ZIP \u53CA\u5305\u5185\u6587\u4EF6\u54C8\u5E0C\uFF0C\u5E76\u6838\u67E5\u53D1\u5E03 DLL \u7684 IL \u548C\u5916\u90E8\u8C03\u7528\u3002\u6559\u7A0B\u6CE8\u518C Wonder \u5185\u7F6E\u754C\u9762\u5BFC\u822A\uFF0C\u8BFB\u5199\u63D2\u4EF6\u76EE\u5F55\u4E0B\u7684 progress.json\uFF0C\u5E76\u6E05\u7406\u540C\u76EE\u5F55\u4E34\u65F6\u6587\u4EF6\uFF1B\u672A\u53D1\u73B0\u8054\u7F51\u3001\u542F\u52A8\u8FDB\u7A0B\u3001\u8BFB\u51ED\u636E\u3001\u52A8\u6001\u52A0\u8F7D\u6216\u539F\u751F\u8C03\u7528\u3002\u672A\u8FD0\u884C\u63D2\u4EF6\u3002"
+    }
+  ]
+}
