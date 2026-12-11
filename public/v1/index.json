@@ -76,7 +76,13 @@
         }
       ],
       "id": "io.github.touristh.workspace-tutorial",
-      "sourceUrl": "https://github.com/TouristH/Wonder-WorkspaceTutorial"
+      "sourceUrl": "https://github.com/TouristH/Wonder-WorkspaceTutorial",
+      "review": {
+        "status": "verified",
+        "reviewer": "TouristH",
+        "reviewedAt": "2026-12-11T17:55:21Z",
+        "sha256": "1a644eb9c9598855710ccf8a0a53513b5079992a24e9b5422f3891f91a8173d9"
+      }
     }
   ]
 }
